@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-background: #F5F0E8;
+  --color-accent: #C4401C;
+  --color-black: #1A1A1A;
+  --color-warm-gray: #8A8178;
+  --color-border: #DDD6CC;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-black);
+}
+
+/* Small caps utility for "cocina" subtitle */
+.small-caps {
+  font-variant: small-caps;
+  letter-spacing: 0.15em;
+}
